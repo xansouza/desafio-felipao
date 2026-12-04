@@ -6,7 +6,7 @@ const rl = readline.createInterface({
     output: process.stdout
 });
 
-// Função para classificar o herói
+// Coloquei aqui a lógica para classificar nosso herói
 function classificarHeroi(nome, xp) {
     let nivel;
 
@@ -31,7 +31,7 @@ function classificarHeroi(nome, xp) {
     console.log(`O Herói de nome ${nome} está no nível de ${nivel}`);
 }
 
-// Controle do laço
+// Utilizei aqui o laço de repetição.
 let continuar = true;
 
 function cadastrarHeroi() {
